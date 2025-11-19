@@ -1,7 +1,7 @@
 Name: OYEYEMI OLUWATOBILOBA
 Matric Number: 22CG031946
 Live URL: https://zof.onrender.com/
-GitHub Repository: [Your GitHub repository link]
+GitHub Repository: [https://github.com/XayZay/ZOF]
 
 Deployment Instructions:
 =========================
